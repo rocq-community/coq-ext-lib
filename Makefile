@@ -8,7 +8,7 @@ theories: $(COQMAKEFILE)
 	$(MAKE) -f $(COQMAKEFILE)
 
 $(COQMAKEFILE):
-	$(COQBIN)coq_makefile -f _CoqProject -o $(COQMAKEFILE)
+	$(COQBIN)rocq makefile -f _CoqProject -o $(COQMAKEFILE)
 
 install: $(COQMAKEFILE)
 	$(MAKE) -f $(COQMAKEFILE) install
